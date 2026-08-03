@@ -1,7 +1,16 @@
 import '@mantine/core/styles.css';
+import 'mantine-datatable/styles.css';
+import '@mantine/dates/styles.css';
+
+import dayjs from 'dayjs'
+import customParseFormat from 'dayjs/plugin/customParseFormat'
+
 import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
+import './layout.css';
 import React from 'react';
 import { theme } from '../theme';
+
+dayjs.extend(customParseFormat)
 
 export const metadata = {
   title: 'Mantine Next.js template',
