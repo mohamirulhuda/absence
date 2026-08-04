@@ -1,17 +1,8 @@
 "use client"
-import { HeaderNav } from '@/components/layout/header/HeaderNav';
-import { RecordForm } from '@/features/record/components/RecordForm';
-import { Container, Grid, GridCol } from '@mantine/core';
+import HomePage from '@/features/home/components/HomePage';
 
-export default function HomePage() {
+export default function Page() {
     return (
-        <>
-           <HeaderNav />
-           <Container size={"xl"}>
-            <Grid>
-                <GridCol span={4}><RecordForm /></GridCol>
-            </Grid>
-           </Container>
-        </>
+        <HomePage />
     );
 }

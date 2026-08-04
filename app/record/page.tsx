@@ -1,9 +1,8 @@
 "use client"
-
-import RecordPage from "@/features/record/components/RecordPage";
+import RecordPageClass from '@/features/record/components/RecordPageClass';
 
 export default function Page() {
     return (
-        <RecordPage />
+        <RecordPageClass />
     );
 }

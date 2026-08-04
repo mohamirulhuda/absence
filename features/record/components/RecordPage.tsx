@@ -1,10 +1,13 @@
 "use client"
+import { useParams } from 'next/navigation';
 import { HeaderNav } from '@/components/layout/header/HeaderNav';
 import { RecordForm } from '@/features/record/components/RecordForm';
 import { Button, Card, Container, Grid, GridCol, Text } from '@mantine/core';
 import RecordDataTable from './RecordDataTable';
 
 export default function RecordPage() {
+    const { classId } = useParams();
+
     return (
         <>
            <HeaderNav />
@@ -23,7 +26,7 @@ export default function RecordPage() {
                     <GridCol span={{ base:12 , lg:8 }}>
                         <Card shadow="sm" withBorder>
                             <Card.Section mb={10} py={5} px={15} withBorder>
-                                <Text fw={500}>Data Siswa Kelas</Text>
+                                <Text fw={500}>Data Siswa Kelas <Text fw={500} tt='uppercase' span> { classId } </Text></Text>
                             </Card.Section>
                             <RecordDataTable />
                         </Card>
