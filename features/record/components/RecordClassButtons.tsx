@@ -1,5 +1,4 @@
 'use client'
-
 import { Button, Container, Flex, Paper } from '@mantine/core'
 import Link from 'next/link'
 

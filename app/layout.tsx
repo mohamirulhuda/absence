@@ -13,8 +13,8 @@ import { theme } from '../theme';
 dayjs.extend(customParseFormat)
 
 export const metadata = {
-  title: 'Mantine Next.js template',
-  description: 'I am using Mantine with Next.js!',
+  title: 'Absensi MASA',
+  description: 'Absensi Online MA SUNAN AMPEL PARE',
 };
 
 export default function RootLayout({ children }: { children: any }) {

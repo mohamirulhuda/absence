@@ -1,5 +1,4 @@
 "use client"
-import { useEffect } from 'react';
 import { Text, Card, Grid, Select } from '@mantine/core';
 import { DateInput } from '@mantine/dates';
 import { useAttendance } from '../hooks/useAttendance';

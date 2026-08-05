@@ -1,8 +1,6 @@
 "use client"
 import {
-  IconBuildingBank,
   IconClipboardData,
-  IconCreditCard,
   IconTablePlus
 } from '@tabler/icons-react';
 import {
